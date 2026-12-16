@@ -6,8 +6,7 @@
 
 | Project | Role | Stack & Verification |
 |---|---|---|
-| [**`conicfolio`**](https://github.com/Anagatam/conicfolio) | Official Python SDK, CLI & 1-line CVXPY/PuLP drop-in across **18 industries** (with specialized finance engine **`folioquant`**) | `Apache-2.0` · `95% Codecov` · `OpenSSF Scorecard` · `mypy` |
-| [**`conicfolio-docs`**](https://github.com/Anagatam/conicfolio-docs) | Developer documentation, mathematical formulations, and institutional cookbooks ([docs.conicfolio.com](https://docs.conicfolio.com)) | `MkDocs` · `Docusaurus 3` · `KaTeX` |
+| [**`conicfolio`**](https://github.com/Anagatam/conicfolio) | Official Python SDK, CLI, 1-line CVXPY/PuLP drop-in & docs across **18 industries** (with specialized finance engine **`folioquant`**) — [docs.conicfolio.com](https://docs.conicfolio.com) | `Apache-2.0` · `95% Codecov` · `OpenSSF Scorecard` · `mypy` |
 | [**`Canopy`**](https://github.com/Anagatam/Canopy) | Hierarchical portfolio allocation (HRP, HERC, NCO), robust covariance & walk-forward backtesting in Python | `Open Source Python` |
 | [**`Nexus`**](https://github.com/Anagatam/Nexus) | Portfolio tail-risk measurement engine (VaR, CVaR, Tail Gini, RLVaR) with CVXPY integration | `Open Source Python` |
 | [**`Krama`**](https://github.com/Anagatam/Krama) | Time-series forecasting engine — trend decomposition, Fourier seasonality, PELT changepoints & audit trails | `Open Source Python` |
