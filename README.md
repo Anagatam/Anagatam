@@ -1,4 +1,8 @@
-![Anagatam — Software, Cloud APIs & Developer Tools](assets/banner.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
+  <img alt="Anagatam Technologies — Software, Cloud APIs & Developer Tools" src="assets/banner-dark.png" width="100%">
+</picture>
 
 **Anagatam** (`Anagatam Technologies Private Limited`) is a technology company building software products, cloud APIs, and open-source developer tools.
 
